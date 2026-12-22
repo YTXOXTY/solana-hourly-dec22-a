@@ -1,4 +1,5 @@
 // Hourly Solana paper-trading entry (solana-bars-1h template).
+// Session: Dec 22 hourly Solana bounty (solana-hourly-dec22-a).
 //
 // 72 hourly bars, long only, $10,000 paper capital, ranked by net
 // PnL; a prize also requires beating the house buy-and-hold, which
